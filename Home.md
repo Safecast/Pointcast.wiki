@@ -1,4 +1,4 @@
-# Welcome to the nGeigie_V2.0 wiki!
+# Welcome to the `Pointcast wiki!
 
 Licensing
 Hardware
